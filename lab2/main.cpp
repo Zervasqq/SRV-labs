@@ -16,9 +16,9 @@ void Func(std::string name) {
     }
 
     
-    m.lock();
+    //m.lock();
     std::cout << name << ": " << i << std::endl;
-    m.unlock();
+    //m.unlock();
 }
 
 int main() {
